@@ -1,0 +1,121 @@
+/* Ici on applique le meme calcul de taille a tous les elements (CSS vu dans le chapitre 3) */
+* { box-sizing: border-box; }
+
+/* Police globale et tableau au milieu */
+body { font-family: Calibri, Arial, sans-serif; font-size: 14px; }
+#table_container { max-width: 908px; margin-left: auto; margin-right: auto; margin-top: 40px; }
+
+/* Tableau */
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th, td { border: 1px solid #ddd; padding: 10px 12px; }
+th { background-color: #007db8; color: white; text-align: center; }
+th:nth-child(1), th:nth-child(4) { width: 10%; }
+th:nth-child(2), th:nth-child(3) { width: 40%; }
+.col_number { text-align: center; }
+.col_text { text-align: left; }
+
+/* Barre de résumé */
+#container_summary {
+  display: flex;
+  justify-content: space-between;
+  background-color: #eee;
+  border: 1px solid #ddd;
+  padding: 0 12px;
+}
+
+/* Zone des boutons */
+#container_btn {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-top: none;
+}
+
+/* Boutons de la page d'accueil (ce sont des liens <a>, donc pas de soulignement) */
+.btn-add, .btn-del, .btn-consol {
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 9px 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-add { background-color: #04b404; }
+.btn-del { background-color: #ff0000; }
+.btn-consol { background-color: #bb8b00; }
+
+/* Boutons bleus des pages formAdd, formDelete et dataJson */
+.btn-blue {
+  background-color: #0070c0;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 9px 20px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Boite des formulaires formAdd et formDelete (pages 7 et 8 du TP) */
+form {
+  width: 400px;
+  margin: 60px auto;
+  padding: 25px;
+  border: 2px solid black;
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* Chaque champ sur sa ligne, bien aligné */
+form label {
+  display: inline-block;
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+form input[type="text"], form input[type="number"] {
+  width: 260px;
+  height: 32px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  padding-left: 8px;
+}
+
+/* Boutons Ajouter, Supprimer et Annuler côte à côte */
+form .btn-blue {
+  margin-top: 10px;
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* Page dataJson : le texte JSON dans une boite (page 9 du TP) */
+body > p {
+  width: 700px;
+  margin: 60px auto 0 auto;
+  padding: 20px;
+  border: 2px solid black;
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 16px;
+  word-wrap: break-word;
+}
+
+/* Bouton Retour sous la boite, a droite */
+body > a.btn-blue {
+  display: block;
+  width: 80px;
+  margin: 15px auto 0 auto;
+  text-align: center;
+  position: relative;
+  left: 310px;
+}
+
+/* bouton Modifier */
+.btn-upd {
+  color: white;
+  font-weight: bold;
+  padding: 9px 10px;
+  text-decoration: none;
+  background-color: black;
+}
